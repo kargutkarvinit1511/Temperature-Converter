@@ -1,0 +1,54 @@
+body{
+
+	background: linear-gradient(to right, black, gray);
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+
+	}
+
+.box{
+
+	background: linear-gradient(to right, gray, black);
+	border: none;
+	border-radius: 30px;
+	color: white;
+	text-align: center;
+	padding: 30px;
+	width: 400px;
+
+	}
+
+input{
+
+	width: 90%;
+	border: none;
+	border-radius: 5px;
+	padding: 10px;
+	margin: 10px;
+	cursor: crosshair;
+	
+	}
+
+button{
+
+	background: linear-gradient(to right, blue, cyan);
+	border: none;
+	border-radius: 5px;
+	padding: 5px;
+	margin: 5px;
+	cursor: crosshair;
+	transition: 0.2s;
+	WIDTH: 100%;
+	color: white;
+	
+	}
+
+button:hover{
+
+	opacity:0.8;
+	transform: scale(1.1);
+
+	}
